@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Old Prussian NLP Legacy (prg / prus1238): Multi-Layer Historical Corpus, NFC Normalizer, Baltic Morphological Segmenter, CLDF/Parquet Publisher, and Tokenization Probe"
+message: "If you use this pipeline or dataset, please cite it as below."
+type: software
+authors:
+  - family-names: "Contreras"
+    given-names: "Maria"
+    affiliation: "Disentangle Lab"
+version: "0.1.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+repository-code: "https://github.com/Disentangle-Lab/old-prussian-nlp-legacy"
+keywords:
+  - old-prussian
+  - baltic
+  - elbing-vocabulary
+  - enchiridion
+  - cldf
+  - tokenization

@@ -1,0 +1,26 @@
+{
+  "title": "Old Prussian NLP Legacy (prg / prus1238): Multi-Layer Historical Corpus, Baltic Morphological Segmenter, CLDF/Parquet Pipeline, and MBA Tokenization Probe",
+  "description": "Reproducible computational linguistics pipeline for Old Prussian (West Baltic; ISO 639-3: prg, Glottocode: prus1238) from Public Domain critical editions (Berneker 1896: Elbing Vocabulary c. 1400, First & Second Catechisms 1545, Enchiridion 1561; Trautmann 1910 Worterbuch), with dialect-isolated document-level splits (Pomesanian vs Samland), license-gated CLDF + Parquet exports, and 5-tokenizer MBA + stratified probes.",
+  "upload_type": "dataset",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab"
+    }
+  ],
+  "keywords": [
+    "Old Prussian",
+    "prg",
+    "prus1238",
+    "West Baltic",
+    "Elbing Vocabulary",
+    "Enchiridion 1561",
+    "CLDF",
+    "Parquet",
+    "morphological segmentation",
+    "tokenization",
+    "Disentangle Lab"
+  ],
+  "version": "0.1.0"
+}

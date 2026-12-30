@@ -1,0 +1,21 @@
+{
+  "loaded_by_source": {
+    "berneker_1896_elbing": 805,
+    "berneker_1896_catechism1": 10,
+    "berneker_1896_catechism2": 15,
+    "berneker_1896_enchiridion": 511,
+    "trautmann_1910_worterbuch": 1120
+  },
+  "deduplication": {
+    "input_units": 2461,
+    "kept_units": 2406,
+    "duplicates_removed": 55,
+    "duplicates_removed_by_source": {
+      "berneker_1896_elbing": 1,
+      "berneker_1896_enchiridion": 49,
+      "trautmann_1910_worterbuch": 5
+    }
+  },
+  "redistributable_units": 2406,
+  "license_blocked_units_by_source": {}
+}

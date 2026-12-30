@@ -1,0 +1,78 @@
+{
+  "corpus_version": "0.1.0",
+  "language": "Old Prussian (prg / prus1238)",
+  "redistributable_only": true,
+  "total_units": 2406,
+  "total_documents": 74,
+  "total_dialects": 2,
+  "single_word_units": 1898,
+  "unique_word_types_total": 1623,
+  "units_by_source": {
+    "berneker_1896_catechism1": 10,
+    "berneker_1896_catechism2": 15,
+    "berneker_1896_elbing": 804,
+    "berneker_1896_enchiridion": 462,
+    "trautmann_1910_worterbuch": 1115
+  },
+  "units_by_type": {
+    "word": 1898,
+    "phrase": 21,
+    "sentence": 487
+  },
+  "dialects": {
+    "pomesanian": {
+      "units": 1310,
+      "documents": 31,
+      "unique_word_types": 1041,
+      "unit_types": {
+        "word": 1289,
+        "phrase": 21
+      },
+      "sources": {
+        "berneker_1896_elbing": 804,
+        "trautmann_1910_worterbuch": 506
+      },
+      "train_docs": 23,
+      "test_docs": 8,
+      "cross_split_word_overlap": {
+        "train_unique_word_types": 770,
+        "test_unique_word_types": 386,
+        "exact_overlap_types": 115,
+        "unseen_test_word_types": 271,
+        "overlap_rate_of_test": 0.2979
+      }
+    },
+    "samland": {
+      "units": 1096,
+      "documents": 43,
+      "unique_word_types": 609,
+      "unit_types": {
+        "sentence": 487,
+        "word": 609
+      },
+      "sources": {
+        "berneker_1896_catechism1": 10,
+        "berneker_1896_catechism2": 15,
+        "berneker_1896_enchiridion": 462,
+        "trautmann_1910_worterbuch": 609
+      },
+      "train_docs": 33,
+      "test_docs": 10,
+      "cross_split_word_overlap": {
+        "train_unique_word_types": 448,
+        "test_unique_word_types": 161,
+        "exact_overlap_types": 0,
+        "unseen_test_word_types": 161,
+        "overlap_rate_of_test": 0.0
+      }
+    }
+  },
+  "morph_audit": {
+    "single_word_units": 1898,
+    "exact_surface_match": 1898,
+    "mismatches": 0,
+    "clitic_boundaries_total": 4,
+    "affix_boundaries_total": 924,
+    "mismatch_examples": []
+  }
+}

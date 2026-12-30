@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "language": "Old Prussian (ISO 639-3: prg, Glottocode: prus1238)",
+  "notes": "Versioned deterministic Unicode NFC orthography normalization rules for Old Prussian monuments (Elbing Vocabulary c. 1400, Catechisms 1545, Enchiridion 1561, Trautmann 1910 Worterbuch). Layer 1 (text_original) is NEVER modified.",
+  "global_pre_rules": [
+    {
+      "id": "pre_curly_apostrophe",
+      "pattern": "[\\u2018\\u2019\\u02bc`]",
+      "replacement": "'",
+      "description": "Normalize typographic apostrophes to ASCII apostrophe"
+    },
+    {
+      "id": "pre_long_s",
+      "pattern": "\\u017f",
+      "replacement": "s",
+      "description": "Normalize Unicode long-s (ſ) to s"
+    },
+    {
+      "id": "pre_collapse_ws",
+      "pattern": "\\s+",
+      "replacement": " ",
+      "description": "Collapse repeated whitespace"
+    }
+  ],
+  "source_rules": {
+    "elbing_1400_latin": [
+      {
+        "id": "elbing_strip_footnote_marks",
+        "pattern": "\\s+(?:v,|\\^|\\*|\\d+)$",
+        "replacement": "",
+        "description": "Strip trailing OCR footnote markers in Berneker's Elbing table"
+      },
+      {
+        "id": "elbing_strip_edge_punct",
+        "pattern": "^[.,;:!?\"()\\[\\]\\^]+|[.,;:!?\"()\\[\\]\\^]+$",
+        "replacement": "",
+        "description": "Strip edge punctuation"
+      }
+    ],
+    "catechism_1545_latin": [
+      {
+        "id": "cat_strip_edge_punct",
+        "pattern": "^[.,;:!?\"()\\[\\]]+|[.,;:!?\"()\\[\\]]+$",
+        "replacement": "",
+        "description": "Strip leading and trailing punctuation"
+      }
+    ],
+    "enchiridion_1561_latin": [
+      {
+        "id": "ench_strip_edge_punct",
+        "pattern": "^[.,;:!?\"()\\[\\]]+|[.,;:!?\"()\\[\\]]+$",
+        "replacement": "",
+        "description": "Strip leading and trailing punctuation"
+      }
+    ],
+    "trautmann_1910_latin": [
+      {
+        "id": "trau_strip_edge_punct",
+        "pattern": "^[.,;:!?\"()\\[\\]*]+|[.,;:!?\"()\\[\\]*]+$",
+        "replacement": "",
+        "description": "Strip edge punctuation and reconstructed asterisk"
+      }
+    ]
+  },
+  "global_post_rules": [
+    {
+      "id": "post_collapse_ws",
+      "pattern": "\\s+",
+      "replacement": " ",
+      "description": "Final whitespace collapse"
+    },
+    {
+      "id": "post_strip_ws",
+      "pattern": "^\\s+|\\s+$",
+      "replacement": "",
+      "description": "Trim leading and trailing spaces"
+    }
+  ]
+}
